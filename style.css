@@ -1,0 +1,95 @@
+/* Global styles */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background: #111;
+  padding: 15px 40px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;        /* 👈 inline navbar */
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #00ff88;
+}
+
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+
+/* Sections */
+.section {
+  padding: 60px 10%;
+  margin-bottom: 20px;
+  background: white;
+  border-radius: 8px;
+}
+
+.section h2 {
+  color: #111;
+  margin-bottom: 10px;
+}
+
+/* Resume link */
+.resume-link {
+  color: #0066ff;
+  font-weight: bold;
+}
+
+.resume-link:hover {
+  text-decoration: underline;
+}
+
+/* Contact form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+}
+
+.contact-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact-form button {
+  background: #111;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #00ff88;
+  color: black;
+}
+
+/* Footer */
+.footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
